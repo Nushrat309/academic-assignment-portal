@@ -1,0 +1,19 @@
+# Miscellaneous
+.DS_Store
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local env files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env
