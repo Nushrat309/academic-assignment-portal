@@ -1,0 +1,6 @@
+@AcademicAssignmentPortal.API_HostAddress = http://localhost:5074
+
+GET {{AcademicAssignmentPortal.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
